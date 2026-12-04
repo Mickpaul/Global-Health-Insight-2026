@@ -29,14 +29,15 @@ This project explores global health patterns, life expectancy, lifestyle indicat
 
 
 ## Key Insights 🔍
-- Customer segmentation: Identify groups based on demographics, employment, and financial balances.
-- Regional opportunities: Determine regions with strong customer presence or higher account balances.
-- Customer acquisition: Understand when customer growth is strongest.
-- Financial behavior: Compare account balances across different customer groups.
-- Targeted marketing: Develop more focused campaigns based on customer characteristics.
+After I inspected the 6,004 records covering 158 countries between 1990 and 2008, i noticed:
+- Life expectancy increased over time for both recorded gender groups showing a consistent upward trend.
+- Significant differences between continents. Europe has the highest recorded continental average (77.42), while Africa has the lowest (58.73)
+- The mean recorded values for lung, liver and stomach cancer variables all increased between 1990 and 2008.
 
+The dataset records higher mean life expectancy for men than women in every year. This is an unusual pattern compared with commonly reported demographic patterns, so the gender labels and underlying definitions should be validated before drawing conclusions.
 ## Dashboard
-[📊Power BI Dashboard Link](https://app.powerbi.com/links/KFxu2vXqb-?ctid=16a0d960-ee74-4f56-a22a-19ae057918b2&pbi_source=linkShare) 
+[📊Tableau Dashboard Link](https://public.tableau.com:9443/views/GapminderHealth_17953676643730/GlobalHealthInsight2026?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) 
+
 
 
 ![image](https://github.com/Mickpaul/Mickpaul.github.io/blob/main/assets/images/UK%20customers%20account.jpg))
