@@ -1,25 +1,24 @@
 # Global-Health-Insight-2026
-Exploratory analysis of global health indicators using Gapminder data.
+An exploratory data analytics project investigating global health indicators across countries and continents using Gapminderheath datasets.
+
+*Dataset note:* The project uses historical data covering 1990–2008. The 2026 title represents the portfolio project, not the latest year of the data. 
 
 ## Overview
-The UK Bank Customers Analysis project explores customer demographic and financial data from a UK banking dataset. The analysis focuses on understanding customer characteristics, account balances, regional distribution, job classifications, gender, age, and customer joining trends
+This project explores global health patterns, life expectancy, lifestyle indicators, cancer-related measures and population trends. The project aims to identify patterns, compare countries and communicate findings through data visualisations.
 
 ## Objectives 🎯
 
-- Analyze the demographic characteristics of bank customers.
-- Understand customer distribution across different regions.
-- Compare customers by gender and job classification.
-- Analyze customer age distribution.
-- Examine customer account balances.
-- Identify regions and customer groups with higher balances.
-- Explore customer acquisition trends based on joining dates.
-- Generate insights that could support customer segmentation and business decisions.
+-  Analyse life expectancy across countries and continents.
+-  Compare health indicators between men and women.
+-  Investigate BMI, blood pressure and cholesterol.
+-  Explore lung, liver and stomach cancer variables.
+-  Investigate global population and population growth.
+-  Identify patterns and communicate insights using visualisations.
 
 ## Tools Used 🛠️
 - Python
-- Pandas
-- NumPy
-- Power BI
+- Excel
+- Tableau
 
 ## Work Flow
 - Data Loading
