@@ -1,7 +1,7 @@
 # Global-Health-Insight-2026
 An exploratory data analytics project investigating global health indicators across countries and continents using Gapminderheath datasets.
 
-*Dataset note:* The project uses historical data covering 1990–2008. The 2026 title represents the portfolio project, not the latest year of the data. 
+**Dataset note:** The project uses historical data covering 1990–2008. The 2026 title represents the portfolio project, not the latest year of the data. 
 
 ## Overview
 This project explores global health patterns, life expectancy, lifestyle indicators, cancer-related measures and population trends. The project aims to identify patterns, compare countries and communicate findings through data visualisations.
@@ -86,7 +86,7 @@ Portfolio: https://mickpaul.github.io
 
 ## ⭐ Acknowledgements
 
-This project was completed as part of my Data Analytics portfolio to demonstrate practical skills in Python, data analysis, and Power BI.
+This project was completed as part of my Data Analytics portfolio to demonstrate practical skills in Excel, data analysis, and Tableau.
 
 
 
