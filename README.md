@@ -43,15 +43,31 @@ The dataset records higher mean life expectancy for men than women in every year
 ![image](https://github.com/Mickpaul/Mickpaul.github.io/blob/main/assets/images/UK%20customers%20account.jpg))
 
 ## Recommendations💡
-- The bank should adopt a data-driven customer strategy that combines demographic, geographic, employment, and financial information. By using customer segmentation and personalized marketing, the bank can improve customer engagement, retention, product adoption, and long-term customer value. 
+Based on the patterns identified, I would recommend the following areas for further public health investigation:
+
+1. Address geographical health inequalities: Further investigate the differences in recorded life expectancy between Africa and Europe to identify potential differences in healthcare access, living conditions and socioeconomic factors.
+
+2. Investigate cancer trends: Examine the rising cancer-related measures by country and gender. Obtain the original indicator definitions before drawing conclusions about cancer risk.
+
+3. Validate gender differences: Check the gender labels and life expectancy methodology to understand why the dataset consistently records higher male life expectancy.
+
+4. Improve healthcare planning: Use reliable, up-to-date population and health statistics to help identify countries and populations that may require additional healthcare resources.
+
+6. Use more recent data: Incorporate information after 2008 to understand whether these historical trends continued.
 
 ## Conclusion📌 
 
-The UK Bank Customers Analysis project demonstrates how customer data can be transformed into meaningful business insights. By examining demographics, regions, job classifications, account balances, and customer joining trends, the analysis provides a foundation for customer segmentation, targeted marketing, and data-driven banking decisions.
+The Global Health Insights project demonstrates how data analytics can be used to explore global health patterns and identify differences between countries, continents and gender categories.
+
+The analysis identified an overall increase in recorded life expectancy between 1990 and 2008, considerable geographical differences, changes in selected health indicators and increases in the recorded cancer-related measures.
+The findings highlight the importance of understanding global health inequalities and investigating changes in health indicators over time.
+
+However, the dataset has limitations, particularly its historical coverage and lack of detailed definitions for some variables. Further investigation using more recent and comprehensive data would be necessary to support stronger conclusions.
+
 
 ## Files
-- UK-Bank-Customers.csv
-- UK Bank Customers BI Report.pbix
+- GapminderHealth.xlsx
+- GapminderHealth.twbx
 
 
 
