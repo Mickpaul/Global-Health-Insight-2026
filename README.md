@@ -40,7 +40,8 @@ The dataset records higher mean life expectancy for men than women in every year
 
 
 
-![image](https://github.com/Mickpaul/Mickpaul.github.io/blob/main/assets/images/UK%20customers%20account.jpg))
+![image](https://github.com/Mickpaul/Mickpaul.github.io/blob/main/assets/images/45.jpg))
+
 
 ## Recommendations💡
 Based on the patterns identified, I would recommend the following areas for further public health investigation:
